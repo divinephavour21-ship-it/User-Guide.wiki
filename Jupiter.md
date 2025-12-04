@@ -2,7 +2,7 @@ JUPITER : SOLANA  DEX  AGGREGATOR
 STEP BY STEP GUIDE 
 
 
-![alt](url)
+![Jupiter](https://share.google/18o9lHYBBmNktWxCF)
 In the Solana ecosystem, where hundreds of tokens, liquidity pools, and decentralized exchanges (DEXs) coexist, finding the best price for a token swap can be complicated. 
 But Jupiter makes it very easy
 
